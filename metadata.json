@@ -1,0 +1,8 @@
+{
+  "name": "Yeehong Ho Portfolio",
+  "description": "Personal portfolio of Yeehong Ho — Applied AI Apprentice at SNAIC.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

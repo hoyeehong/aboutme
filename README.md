@@ -1,11 +1,13 @@
-<div align="center">
+# My Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Personal portfolio — plain HTML/CSS, no build step required.
 
-  <h1>Built with AI Studio</h2>
+## Structure
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```
+public/   ← all site files (HTML, CSS, assets)
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Deploy
 
-</div>
+Push to `main`. GitHub Actions automatically publishes `public/` to GitHub Pages.
