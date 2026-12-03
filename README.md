@@ -10,4 +10,4 @@ public/   ← all site files (HTML, CSS, assets)
 
 ## Deploy
 
-Push to `main`. GitHub Actions automatically publishes `public/` to GitHub Pages.
+Before the first deploy, enable GitHub Pages in the repository settings and set the source to GitHub Actions. Push to `main` to publish `public/`.
